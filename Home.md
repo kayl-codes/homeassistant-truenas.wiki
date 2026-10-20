@@ -11,6 +11,9 @@ Explore the available guides and documentation below to enhance your setup:
 * **[📅 TrueNas Configuration Auto Backup](./TrueNas-Configuration-Auto-Backup)**
   *Set up an automated, 7-day rolling configuration backup that includes your critical Secret Seed, fully script-based and integrated into Home Assistant.*
 
+* **[🔌 A NAS That Is Not Always On](./On-Demand-NAS)**
+  *Make the integration reconnect quickly when your TrueNAS is only powered up on demand, with ready-to-use automations for Wake-on-LAN, backup runs and shutdown.*
+
 * **🛠️ More Guides Coming Soon!**
   *Advanced automation blueprints, dashboard card examples, and monitoring tips are currently being prepared.*
 
