@@ -17,7 +17,7 @@ The rest of this page is about the second case.
 
 ## 🚀 Built In: Reconnect When the NAS Announces Itself
 
-From **v2.12.1**, the integration retries right away when the NAS announces itself on the network (zeroconf / mDNS). TrueNAS does this on every boot, so in most home networks no extra setup is needed.
+From **v2.13.0**, the integration retries right away when the NAS announces itself on the network (zeroconf / mDNS). TrueNAS does this on every boot, so in most home networks no extra setup is needed.
 
 This works only when Home Assistant can see the NAS's mDNS announcements:
 
